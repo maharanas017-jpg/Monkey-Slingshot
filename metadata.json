@@ -1,0 +1,6 @@
+{
+  "name": "Monkey Slingshot",
+  "description": "Launch various monkeys to smash constructions, collect coconuts, trigger special abilities, and secure hidden bananas across multiple levels, with adjustable difficulty, power-ups, achievements, and 16-language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
